@@ -1,3 +1,6 @@
+ARCHIVE - Not maintained.
+
+
 # Alveus PTZ Control
 
 This is a community-built, open source tool for controlling the Alveus Sanctuary cameras.
